@@ -7,6 +7,11 @@ solar array, holding the **inverter, the switchboard and a battery on wheels**. 
 a single-pitch galvanised roof, a floor raised 33 cm above the ground, cross ventilation, cable conduits laid
 while building – and a **door frame with no welding**.
 
+## Video
+
+Watch the whole build step by step on YouTube: **https://youtu.be/wfbK2PWA7-c**
+(audio in English, Tiếng Việt, Español and Português – pick the track in the player settings).
+
 ## Choose your language
 
 | Language | Folder | Drawings | Estimate | Spreadsheet |
